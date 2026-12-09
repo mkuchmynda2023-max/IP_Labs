@@ -120,7 +120,7 @@ th {
     background-color: #033d82;
 }
 
-@keyframes shadow-pulse {
+@keyframes animatia1 {
     0% {
         box-shadow: 0 0 0 0 rgba(6, 84, 179, 0.7);
     }
