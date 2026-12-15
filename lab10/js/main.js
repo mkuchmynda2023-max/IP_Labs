@@ -1,4 +1,3 @@
-// Завдання 1: Вивід матриці одним блоком
 let n = Number(prompt("Розмір матриці n:"));
 let matrix = "";
 
@@ -14,7 +13,6 @@ for (let y = 0; y < n; y++) {
 }
 console.log(matrix);
 
-// Завдання 2: Геометричний ряд
 let a = Number(prompt("Початкове число a:"));
 let r = Number(prompt("Множник r:"));
 let count = Number(prompt("Кількість елементів n:"));
@@ -29,7 +27,6 @@ for (let step = 0; step < count; step++) {
 }
 console.log("S = " + text + " = " + s);
 
-// Завдання 3: Калькулятор
 while (true) {
     let sign = prompt("Виберіть дію (+, -, *, /, %) або введіть end:");
     if (sign === "end") {
